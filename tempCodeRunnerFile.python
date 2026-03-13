@@ -1,0 +1,12 @@
+# '''# name = "rahul"
+# # n = len(name)
+# # print (name.endswith("ul"))
+# # print (name.startswith("ul"))
+# c=input("enter your name:")
+# print("good after noon" + c) # you acn use commma also
+
+
+'''this is the format'''
+c=input ("enter your name :")
+date =(input("enter date (DD-MM-YY): "))
+print ("Dear " + c +" \nyou are selected  \n"+ date  )
